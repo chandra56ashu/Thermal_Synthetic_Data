@@ -2,7 +2,7 @@
 
 This repository contains a **synthetic CAD data generation pipeline** built using **FreeCAD (headless mode)**.  
 It programmatically generates random 3D B-Rep solids and injects fine-grained geometric features such as holes, fillets, and chamfers.  
-The generated parts are exported as **STEP files** along with **JSON label metadata**, making the dataset suitable for **thermal analysis, simulation, or machine learning workflows**.
+The generated parts are exported as **STEP files** along with **JSON label metadata**, making the dataset suitable for **machine learning workflows**.
 
 ---
 
