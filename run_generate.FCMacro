@@ -1,0 +1,16 @@
+import sys
+from pathlib import Path
+
+SCRIPT = r"E:\Cranfield_BDA\Netrexo_step_file_ppt\script\random_feature_Script.py"
+OUTDIR = r"E:\Cranfield_BDA\Netrexo_step_file_ppt\script\random_data"
+
+Path(OUTDIR).mkdir(parents=True, exist_ok=True)
+
+sys.argv = [SCRIPT, "--out", OUTDIR, "--n", "1000", "--seed", "42"]
+
+print("Launcher running:", SCRIPT)
+print("ARGV passed to script:", sys.argv)
+
+with open(SCRIPT, "r", encoding="utf-8") as f:
+    code = f.read()
+exec(compile(code, SCRIPT, "exec"))
